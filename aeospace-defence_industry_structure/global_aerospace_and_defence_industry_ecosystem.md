@@ -828,3 +828,177 @@ These customers can cooperate through multinational programmes, joint procuremen
 The EU also supports certain defence industrial cooperation initiatives, but it does not replace national armed forces.
 
 ---
+
+# 6. Day 5 — Europe: Manufacturers and Industrial Structure
+
+Europe's aerospace industry includes multinational manufacturers, engine manufacturers, defence contractors and specialised subsystem suppliers.
+
+## 6.1 Airbus
+
+Airbus is a multinational aerospace company with major activities in:
+
+- Commercial aircraft.
+- Helicopters.
+- Defence.
+- Space systems.
+
+### Airbus Commercial Aircraft
+
+Airbus develops and manufactures commercial passenger aircraft.
+
+Its products serve:
+
+- Airlines.
+- Leasing companies.
+- Cargo operators.
+- Other commercial customers.
+
+### Airbus Defence and Space
+
+Its capabilities include:
+
+- Military transport aircraft.
+- Defence electronics.
+- Military communications.
+- Space systems.
+- Satellites.
+- Earth observation.
+- Military aerospace systems.
+
+### Airbus Helicopters
+
+This business develops and manufactures helicopters for:
+
+- Civil operators.
+- Emergency services.
+- Military users.
+- Government organisations.
+
+### Why study Airbus?
+
+Airbus demonstrates how multinational industrial cooperation can produce globally competitive aerospace platforms.
+
+It also demonstrates how commercial aviation, defence and space can coexist within one corporate ecosystem.
+
+## 6.2 Safran
+
+Safran is a major French aerospace and defence technology group.
+
+Its activities include:
+
+- Aircraft engines.
+- Engine components.
+- Landing systems.
+- Avionics.
+- Electrical systems.
+- Aerospace equipment.
+- Defence technologies.
+- Maintenance and support.
+
+Safran is particularly important for understanding aerospace propulsion and subsystem manufacturing.
+
+It is also involved in the CFM International joint venture with GE Aerospace, which develops and manufactures commercial aircraft engines.
+
+### What does Safran teach us?
+
+The aerospace industry depends heavily on specialised subsystem manufacturers.
+
+An aircraft manufacturer may integrate the complete aircraft, but it may depend on external companies for:
+
+- Engines.
+- Landing gear.
+- Sensors.
+- Electrical systems.
+- Avionics.
+- Components.
+
+This creates an industrial network rather than a simple manufacturer-to-customer relationship.
+
+## 6.3 Rolls-Royce
+
+Rolls-Royce is a major British engineering company with significant aerospace and defence activities.
+
+Its aerospace business includes:
+
+- Civil aerospace engines.
+- Defence aerospace engines.
+- Engine technology.
+- Power and propulsion systems.
+- Engine maintenance and lifecycle services.
+
+### Why study Rolls-Royce?
+
+Aircraft engines are among the most technologically complex and expensive systems in aerospace.
+
+Their development requires expertise in:
+
+- Thermodynamics.
+- Fluid mechanics.
+- Combustion.
+- Turbomachinery.
+- Materials science.
+- Structural mechanics.
+- Manufacturing.
+- Thermal management.
+- Reliability engineering.
+
+Rolls-Royce is an excellent example of a specialised propulsion company that serves several aircraft manufacturers and military customers.
+
+## 6.4 Europe is not only Airbus
+
+A common mistake is to equate the European aerospace industry entirely with Airbus.
+
+Europe also contains:
+
+- Safran.
+- Rolls-Royce.
+- Leonardo.
+- Thales.
+- Dassault Aviation.
+- BAE Systems.
+- MBDA.
+- Numerous specialised component manufacturers.
+- National research institutions.
+- Thousands of SMEs.
+
+The companies named in this week are only a starting point.
+
+## 6.5 European industrial structure
+
+```text
+              EUROPEAN GOVERNMENTS
+                       |
+             +---------+---------+
+             |                   |
+             v                   v
+       NATIONAL MILITARIES    CIVIL MARKETS
+             |                   |
+             v                   v
+      DEFENCE REQUIREMENTS   AIRLINES / OPERATORS
+             |                   |
+             +---------+---------+
+                       |
+                       v
+              EUROPEAN INDUSTRY
+                       |
+          +------------+-------------+
+          |            |             |
+          v            v             v
+       AIRBUS        SAFRAN      ROLLS-ROYCE
+          |            |             |
+          v            v             v
+       AIRFRAMES     ENGINES       ENGINES
+       AND SYSTEMS   AND SYSTEMS   AND SERVICES
+          |            |             |
+          +------------+-------------+
+                       |
+                       v
+               SUPPLIERS AND SMEs
+                       |
+                       v
+               INTEGRATED PRODUCTS
+```
+
+This is an illustrative industrial map. Airbus, Safran and Rolls-Royce have different corporate structures, customers and partnerships. Their positions should not be interpreted as a single linear supply chain.
+
+---
