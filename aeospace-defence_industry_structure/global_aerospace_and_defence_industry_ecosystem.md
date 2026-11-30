@@ -1002,3 +1002,100 @@ The companies named in this week are only a starting point.
 This is an illustrative industrial map. Airbus, Safran and Rolls-Royce have different corporate structures, customers and partnerships. Their positions should not be interpreted as a single linear supply chain.
 
 ---
+
+# 7. Day 6 — India vs United States vs Europe
+
+Now bring together everything from Weeks 1–4.
+
+## 7.1 Government and institutional structures
+
+| Function | India | United States | Europe |
+|---|---|---|---|
+| Government framework | Separate ministries and departments | Federal government and departments | EU institutions and national governments |
+| Civil aviation regulator | DGCA | FAA | EASA and national authorities |
+| Defence administration | Ministry of Defence | Department of Defense | National defence ministries |
+| Defence research | DRDO and other organisations | DARPA and military research organisations | National agencies and multinational programmes |
+| Space research | ISRO | NASA | ESA and national space agencies |
+| Space commercialisation / private participation | NSIL and IN-SPACe | NASA commercial partnerships and private industry; FAA regulates applicable commercial launches | ESA, EU programmes, national frameworks and private industry |
+
+## 7.2 Defence industrial structures
+
+| Parameter | India | United States | Europe |
+|---|---|---|---|
+| Government-owned manufacturers | DPSUs | Government agencies and laboratories, with major platform production through private contractors | National public-sector and private industrial organisations |
+| Private defence primes | Expanding industrial base | Large established defence contractors | Major multinational and national defence contractors |
+| Military customer structure | Three Indian Armed Forces | US military services under DoD | Individual national armed forces |
+| Defence R&D | DRDO and other institutions | DARPA, service laboratories and other organisations | National research organisations and multinational programmes |
+| Startup support | iDEX and other initiatives | DARPA programmes, SBIR/STTR and other mechanisms | EU programmes, national initiatives and industrial partnerships |
+| Industrial supply chain | DPSUs, private companies and MSMEs | Prime contractors and extensive supplier networks | Cross-border industrial networks and national suppliers |
+
+## 7.3 Civil aviation structures
+
+| Parameter | India | United States | Europe |
+|---|---|---|---|
+| Regulator | DGCA | FAA | EASA and national authorities |
+| Major aircraft manufacturer | HAL in selected aircraft categories | Boeing | Airbus |
+| Engine and subsystem ecosystem | HAL and specialised industrial suppliers | RTX businesses and other specialised manufacturers | Safran, Rolls-Royce and other manufacturers |
+| Customers | Airlines and other civil operators | Airlines and other civil operators | Airlines and other civil operators |
+| Certification environment | Indian civil aviation framework | US civil aviation framework | Common European framework with national authorities |
+
+## 7.4 Space structures
+
+| Parameter | India | United States | Europe |
+|---|---|---|---|
+| Major government space organisation | ISRO | NASA | ESA and national agencies |
+| Government space framework | Department of Space | Federal government | EU institutions, ESA and national governments |
+| Private-sector participation | IN-SPACe and national framework | Extensive commercial space industry | ESA/EU programmes and national frameworks |
+| Commercialisation | NSIL and private industry | Commercial providers and government contracts | Commercial providers, ESA and EU programmes |
+| Launch and satellite industry | ISRO and private companies | Government and private launch providers | ESA, national programmes and private companies |
+
+## 7.5 Important structural differences
+
+### India
+
+India's ecosystem has historically relied heavily on government institutions for research, development and manufacturing.
+
+The private sector has expanded significantly, and government initiatives are intended to encourage further industrial participation.
+
+The major challenge is building deeper indigenous capabilities across:
+
+- Engines.
+- Materials.
+- Avionics.
+- Sensors.
+- Advanced manufacturing.
+- Software.
+- Testing infrastructure.
+- High-end subsystems.
+
+### United States
+
+The United States has a large defence customer base and an extensive private defence industrial sector.
+
+Government research agencies, military organisations, universities and private companies interact through funding, contracts, development programmes and technology transition.
+
+Its ecosystem is notable for the scale and specialisation of its industrial base.
+
+### Europe
+
+Europe combines national industrial capabilities with multinational companies and EU-level institutions.
+
+Its ecosystem relies heavily on cooperation between countries, shared programmes and cross-border industrial supply chains.
+
+This allows specialised capabilities to be distributed across multiple countries, but also creates coordination and procurement challenges.
+
+## 7.6 Do not oversimplify the comparison
+
+Avoid statements such as:
+
+- The US is private-sector driven, while India is government-driven.
+- Europe is controlled by Airbus.
+- NASA controls the entire US space industry.
+- EASA regulates every military aircraft in Europe.
+- The European Commission directly commands European armed forces.
+
+These statements ignore important institutional distinctions.
+
+A good industry analysis recognises that government funding, regulation, public research, private investment and military demand coexist in all three regions.
+
+---
