@@ -1099,3 +1099,126 @@ These statements ignore important institutional distinctions.
 A good industry analysis recognises that government funding, regulation, public research, private investment and military demand coexist in all three regions.
 
 ---
+
+# 8. Day 7 — Building the Global Aerospace and Defence Industry Map
+
+This is the main exercise of Week 4.
+
+You will combine the institutional knowledge from Weeks 1–3 with the foreign ecosystem research from this week.
+
+## 8.1 Start with three regional branches
+
+```text
+              GLOBAL AEROSPACE & DEFENCE
+                          |
+          +----------------+----------------+
+          |                |                |
+          v                v                v
+        INDIA         UNITED STATES       EUROPE
+          |                |                |
+          v                v                v
+    GOVERNMENT        FEDERAL GOVT.     EU + NATIONAL
+    INSTITUTIONS      INSTITUTIONS      GOVERNMENTS
+          |                |                |
+          v                v                v
+    MILITARY USERS     DoD / SERVICES    NATIONAL MILITARIES
+          |                |                |
+          v                v                v
+    RESEARCH           DARPA / NASA      ESA / NATIONAL
+    ORGANISATIONS      / RESEARCH        RESEARCH
+          |                |                |
+          v                v                v
+    MANUFACTURERS      PRIVATE PRIMES    MULTINATIONAL
+    AND DPSUs          AND SUPPLIERS     INDUSTRY
+          |                |                |
+          v                v                v
+    MSMEs / STARTUPS   SUPPLIERS         SMEs / SUPPLIERS
+```
+
+This is a high-level comparison, not a reporting hierarchy.
+
+## 8.2 Add the civil aviation regulators
+
+Place these alongside their respective civil aviation ecosystems:
+
+- India: DGCA.
+- United States: FAA.
+- Europe: EASA and national aviation authorities.
+
+They regulate civil aviation within their respective legal responsibilities.
+
+Do not place them inside the military procurement chain.
+
+## 8.3 Add the space ecosystem
+
+India:
+
+- Department of Space.
+- ISRO.
+- IN-SPACe.
+- NSIL.
+
+United States:
+
+- NASA.
+- DoD and military space organisations.
+- Commercial space companies.
+- FAA for applicable commercial space transportation licensing.
+
+Europe:
+
+- ESA.
+- European Commission, particularly DG DEFIS.
+- EU Space Programme institutions.
+- National space agencies.
+- Private space companies.
+
+## 8.4 Add the companies
+
+### India
+
+- HAL.
+- BEL.
+- BDL.
+- MIDHANI.
+- Tata Advanced Systems.
+- L&T.
+- Mahindra Defence.
+- Other private companies and MSMEs.
+
+### United States
+
+- Boeing.
+- Lockheed Martin.
+- Northrop Grumman.
+- RTX.
+
+### Europe
+
+- Airbus.
+- Safran.
+- Rolls-Royce.
+
+Add other companies only when you understand their roles.
+
+## 8.5 Connect the three regions
+
+Your map should also include international relationships.
+
+Examples:
+
+- International aircraft supply chains.
+- Engine and component partnerships.
+- Joint ventures.
+- Technology licensing.
+- International certification.
+- Commercial aircraft customers.
+- Defence exports.
+- Space cooperation.
+- Research collaborations.
+
+A company may manufacture in one country, source components from another and sell its products globally.
+
+This is why aerospace is an international industry even when defence programmes are driven by national security requirements.
+
+---
