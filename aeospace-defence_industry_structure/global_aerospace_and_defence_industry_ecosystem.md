@@ -1222,3 +1222,43 @@ A company may manufacture in one country, source components from another and sel
 This is why aerospace is an international industry even when defence programmes are driven by national security requirements.
 
 ---
+
+# 9. Understanding the Major Organisations
+
+Use this table as a quick reference.
+
+## 9.1 United States
+
+| Organisation | Primary role | Ecosystem position |
+|---|---|---|
+| FAA | Civil aviation safety, certification, airspace and applicable commercial space transportation regulation | Regulator |
+| NASA | Civil space missions, aeronautics research and space technology | Research and mission agency |
+| DoD | National defence and military capability | Government defence customer and administrator |
+| DARPA | Advanced research and technology development for national security | Defence innovation agency |
+| US Air Force | Air and space-related military capabilities | Military customer and operator |
+| US Navy | Naval aviation and maritime military capabilities | Military customer and operator |
+| US Army | Land-force aviation and associated systems | Military customer and operator |
+
+## 9.2 Europe
+
+| Organisation | Primary role | Ecosystem position |
+|---|---|---|
+| European Commission | EU policy and programmes, including defence industry and space | EU executive and policy institution |
+| EASA | Civil aviation safety and certification | Regulator and certification agency |
+| ESA | Cooperative European space research and missions | Intergovernmental space agency |
+
+## 9.3 Manufacturers
+
+| Company | Main industrial role |
+|---|---|
+| Airbus | Commercial aircraft, helicopters, defence and space |
+| Boeing | Commercial aircraft, defence, space and services |
+| Lockheed Martin | Military aircraft, missiles, integrated defence and space systems |
+| Northrop Grumman | Aerospace, autonomous systems, defence electronics and space |
+| RTX | Avionics, aircraft engines, defence electronics and missile systems |
+| Safran | Aircraft engines, avionics, aerospace equipment and defence technologies |
+| Rolls-Royce | Civil and defence aircraft engines and propulsion services |
+
+These categories are simplified. Each company operates through multiple business units, subsidiaries, joint ventures and international partnerships.
+
+---
